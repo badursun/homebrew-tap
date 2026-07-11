@@ -7,7 +7,7 @@ cask "devhost-manager" do
   desc "Local domains for running Docker projects"
   homepage "https://github.com/badursun/DevHost-Manager"
 
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   app "DevHost Manager.app"
 
